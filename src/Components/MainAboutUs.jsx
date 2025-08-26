@@ -18,23 +18,23 @@ export default function MainAboutUs() {
   }, []);
 
   return (
-    <main id="main" className="flex mt-20 flex-col-reverse md:flex-row justify-center items-center gap-10 w-full px-4 md:px-20 py-10">
+    <main id="main" className="flex text-white bg-[#192350] flex-col-reverse md:flex-row justify-center items-center gap-10 w-full px-4 md:px-20 py-10">
       {/* Text Section */}
       <article className="max-w-full md:max-w-[700px] text-center md:text-right">
-        <h4 className="text-2xl mb-4 font-extrabold">
-          <span className="bg-[#ffd700] text-[#192350] px-1">در</span> باره شرکت
+        <h4 className="text-2xl mb-4 z-50 font-extrabold">
+          <span className="bg-[#ffd700] text-[#192350] px-1 ">در</span> باره شرکت
         </h4>
 
         {/* Background Text - Only show on medium screens and above */}
         <div className="relative hidden md:block">
-          <span className="text-8xl absolute bottom-0 right-14 text-gray-50 z-[-10]">
+          <span className="text-8xl absolute bottom-0 right-14 text-gray-600 -z-0">
             ABOUT US
           </span>
         </div>
 
-        <h2 className="text-4xl text-[#192350] font-bold">شرکت حمل نقل هوشمند بزرگ مقیاس</h2>
+        <h2 className="text-4xl  text-white font-bold">شرکت حمل نقل هوشمند بزرگ مقیاس</h2>
         <h1 className="text-4xl w-fit p-2 text-[#ffd700] font-black mt-3">امین راهنورد نیک</h1>
-        <p className="text-justify text-[#192350] font-bold leading-relaxed mt-4">
+        <p className="text-justify text-white font-bold leading-relaxed mt-4">
           ما سفرنامه‌نویسان جاده‌های بی‌پایان هستیم. شرکت حمل‌ونقل هوشمند با بیش از
           100 شعبه فعال در سراسر کشور شبکه‌ای منسجم و گسترده از خدمات لجستیکی ایجاد
           کرده است. اما داستان ما تنها به مرزهای خاکی ختم نمی‌شود. با همکاری
@@ -44,7 +44,7 @@ export default function MainAboutUs() {
           حمل‌ونقل. این اطمینان را به شما می‌دهیم که محموله‌تان در دستان کاربلدی
           امانت خواهد بود.
         </p>
-        <button className="rounded-2xl shadow-2xl cursor-pointer hover:bg-[#192350c8] transition-all duration-300 ease-in mt-10 bg-[#192350] px-10 py-3 text-white font-bold">معرفی بیشتر</button>
+        <button className="rounded-2xl bg-[#ffd700] text-[#192350] shadow-2xl cursor-pointer hover:bg-[#36437db0] hover:text-white transition-all duration-300 ease-in mt-10 px-10 py-3 font-bold">معرفی بیشتر</button>
       </article>
 
       {/* Image Slider Section */}
@@ -54,7 +54,7 @@ export default function MainAboutUs() {
             key={index}
             src={img}
             alt={`Slide ${index}`}
-            className={`z-[-10] absolute w-full h-full object-cover transition-opacity duration-1000 ${
+            className={`z-[10] absolute w-full h-full object-cover transition-opacity duration-1000 ${
               index === currentIndex ? "opacity-100 z-10" : "opacity-0 z-0"
             }`}
           />

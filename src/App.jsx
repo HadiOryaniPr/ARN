@@ -5,6 +5,9 @@ import MainAboutUs from "./Components/MainAboutUs.jsx";
 import OurServises from "./Components/OurServises.jsx";
 import Agancy from "./Components/Agancy.jsx";
 import ContentSection from "./Components/ContentSection.jsx";
+import CareerSection from "./Components/careerSection.jsx";
+
+
 
 function App() {
   return (
@@ -15,6 +18,7 @@ function App() {
         <OurServises/>
         <Agancy />
         <ContentSection />
+        <CareerSection />
     </div>
   );
 }

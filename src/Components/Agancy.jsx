@@ -1,6 +1,6 @@
 import React from 'react';
-import iranMap from "../assets/images/iranmap.jpg"; 
-
+import { IranMap } from 'react-iran-map'
+import mapData from './data-map'
 const Agancy = () => {
   return (
     <div className="flex flex-col-reverse lg:flex-row justify-between items-center w-full mt-10 lg:mt-20 px-5 lg:px-16 gap-10">
@@ -42,11 +42,21 @@ const Agancy = () => {
 
       {/* Right Section (Image) */}
       <div className="w-full lg:w-1/2 h-130 flex justify-center">
-        <img
+       <IranMap
+        data={mapData}
+        colorRange='30, 70, 181'
+        width={600}
+        textColor='#fff'
+        defaultSelectedProvince='fars'
+        deactiveProvinceColor='#eee'
+        selectedProvinceColor='#ffd700'
+        tooltipTitle=' تعداد نمایندگی های فعال '
+      />
+        {/* <img
           className="max-w-full h-auto rounded-2xl shadow-lg"
           src={iranMap}
           alt="Iran Map"
-        />
+        /> */}
       </div>
     </div>
   );
